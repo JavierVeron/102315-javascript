@@ -1,0 +1,56 @@
+Crear un cotizador de prestamos personales, donde:
+- Solicite el monto a pagar (mínimo: $10.000 - máximo: $100.000.000)
+- Cantidad de cuotas: 12, 24, 36, 48, 60 y 72
+- Agregar algunas de Tasas de Interés: (TNA: 60% y CFT TEA: 102,37%)
+
+Salida: Informar el monto solicitado, cantidad de cuotas y el valor de la cuotas mensual.
+
+Observaciones:
+- Prompt (para entradas), IF, While o For, y functions, Alert o console.log (para salidas)
+- Todo tiene que estar en funciones, y para comenzar el programa se debe llamar a una función cotizadorDePrestamos();
+
+Tips:
+- Constantes => podría ser el monto mínimo, máximo y las Tasas de Interés (valores globales)
+- Variables => Los datos de entrada (monto y cuotas)
+- While => Vamos a validar si el monto ingresado está dentro del rango del mínimo y máximo.
+- Realizar el cálculo de interes
+- Mostrar en un Alert, el resultado final
+
+
+----
+
+Convertidor de Vocales a Números:
+--------------------------------
+Crear un convertidor de vocales a números, donde:
+A => 4
+E => 3
+I => 1
+O => 0
+U => 7
+La salida deberá ser expresada en mayúsculas y con las vocales reemplazas por números.
+Ejemplo:
+Hola Mundo => H0L4 MUND0 (en mayúsculas)
+
+Validar: que no se ingrese texto vacío (podriamos contorlarlo con un While)
+Salida: Utlizar un ALERT
+Tips: Utlizar una función tipo replace
+
+---
+
+Contador de Palabras
+--------------------
+El usuario ingresara una oración, el programa va a contar la cantidad de palabras que tiene esa frase y mostrará en la salida las palabras una debajo de la otra.
+Ejemplo:
+Hola, cómo estás? Todo bien?
+
+Hola,
+cómo
+estás?
+Todo
+bien?
+
+Cantidad: 5
+
+Validar: que no se ingrese texto vacío (podriamos contorlarlo con un While)
+Salida: Utlizar un ALERT
+Tips: Utlizar una función tipo split
