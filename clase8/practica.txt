@@ -1,0 +1,18 @@
+Practica 1
+==========
+
+Crear un Carrito de Compras donde se pueda seleccionar uno o más productos y una vez que cerremos el proceso de comprar informar los productos agregados y el total a pagar.
+
+Observaciones
+1- Crear un array de productos inicial (tema a elección de ustedes) (Id de Producto, Nombre, Precio)
+2- El Carrito debe comenzar vacío
+3- La selección de productos se podria hacer con un prompt donde ingresemos el ID de Producto o bien, recorriendo cada productos y que nos preguntando si deseamos agregar ese Producto al Carrito.
+4- Para finalizar mostramos un Alert con los productos seleccionados y el importe total a pagar
+
+Escenarios
+- Si tenemos un carrito vacío, informar carrito vacío
+- Si tenemos 1 o más productos, informar los nombres del producto (si quieren informar precio unitario) y el total pagar
+
+Utilizar
+FOR, WHILE, IF, Funciones, PROMPT, ALERT, CONFIRM (a elección)
+
