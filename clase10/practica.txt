@@ -1,0 +1,15 @@
+Desarrollar un Ecommerce de Productos (a elección) donde cada producto va a estar compuesto por una instancia de un Clase Definida.
+En dicha clase va a tener propiedades y métodos.
+Clases:
+- Producto
+- Carrito
+
+Agregar propiedades y métodos para construir en Ecommerce.
+
+// Clase Producto
+Propiedades: (id, nombre, precio)
+Métodos: agregar, editar, eliminar y ver (CRUD)
+
+// Clase Carrito
+Propiedades: (carrito)
+Métodos: agregar, quitar, vaciar, total, suma, generarPedido
